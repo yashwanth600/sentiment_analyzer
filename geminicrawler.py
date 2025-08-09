@@ -8,7 +8,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.chrome.options import Options
 import google.generativeai as genai
 
-genai.configure(api_key="yiour_api_key_here")
+genai.configure(api_key="AIzaSyB0wYbqpd9FMMbX95rEavKKT8iZn0gWt5E")
 
 def scrape_youtube_comments(url):
     chrome_options = Options()
